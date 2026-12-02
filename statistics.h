@@ -3,11 +3,10 @@
 
 #ifndef STATISTICS_H
 #define STATISTICS_H
-
 #include <array>
 #include <vector>
-
 using namespace std;
+
 
 struct Statistics {
     double mean;

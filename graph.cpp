@@ -1,6 +1,5 @@
 
 // Purpose: Loads and cleans the email graph, ranks departments and creates induced subgraphs.
-
 #include "graph.h"
 #include <fstream>
 #include <string>

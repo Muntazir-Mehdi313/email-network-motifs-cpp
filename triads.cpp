@@ -1,6 +1,5 @@
 
 // Purpose: Classifies directed triads and counts all 13 connected triad classes.
-
 #include "triads.h"
 #include <algorithm>
 #include <map>
